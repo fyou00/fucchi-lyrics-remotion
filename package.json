@@ -1,0 +1,25 @@
+{
+  "name": "fucchi-lyrics-remotion",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Silky-smooth 3D Lyrics-as-Code video studio built with Remotion, spring physics, and CameraMotionBlur",
+  "scripts": {
+    "dev": "remotion studio src/index.ts",
+    "studio": "remotion studio src/index.ts",
+    "build": "remotion bundle src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "render": "remotion render src/index.ts DieOnThisHill out/die_on_this_hill_fucchi_remotion.mp4 --codec=h264 --crf=17",
+    "render:draft": "remotion render src/index.ts DieOnThisHill out/draft.mp4 --codec=h264 --crf=22 --scale=0.5"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.290",
+    "@remotion/motion-blur": "^4.0.290",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "^4.0.290"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "typescript": "^5.8.2"
+  }
+}
